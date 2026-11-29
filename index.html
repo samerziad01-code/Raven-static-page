@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/og/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/og/apple-touch-icon.png">
 <!-- Link previews (WhatsApp, Facebook, LinkedIn, X). Arabic-only and English-only previews live in /ar/ and /en/. -->
-<link rel="canonical" id="canon" href="https://nexravenjo.com/">
+<!-- canonical is added by the page script for the URL being viewed (/, ?lang=ar or ?lang=en), so Google never sees two different answers -->
 <link rel="alternate" hreflang="ar" href="https://nexravenjo.com/?lang=ar">
 <link rel="alternate" hreflang="en" href="https://nexravenjo.com/?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://nexravenjo.com/">
@@ -1223,7 +1223,9 @@ html.ag-lock body { position: fixed; left: 0; right: 0; width: 100%; }
       ? "ميزان من نكس ريفن: نظام نقاط بيع وكاشير ومخزون وفروع وعملاء ومطاعم ومحاسبة وفوترة إلكترونية عبر جو فوترة، بالعربي والإنجليزي وحتى بدون إنترنت. عمّان، الأردن."
       : "Mizan by NexRaven: point of sale, inventory, branches, customers, restaurants, accounting and JoFotara e-invoicing, in Arabic and English, even offline. Amman, Jordan.");
     var qlang = new URLSearchParams(location.search).get("lang");
-    $("canon").setAttribute("href", "https://nexravenjo.com/" + (qlang === "ar" || qlang === "en" ? "?lang=" + qlang : ""));
+    var canon = document.getElementById("canon");
+    if (!canon) { canon = document.createElement("link"); canon.rel = "canonical"; canon.id = "canon"; document.head.appendChild(canon); }
+    canon.setAttribute("href", "https://nexravenjo.com/" + (qlang === "ar" || qlang === "en" ? "?lang=" + qlang : ""));
     document.querySelectorAll("[data-i]").forEach(function (el) {
       var v = d[el.getAttribute("data-i")];
       if (typeof v !== "string") return;

@@ -28,6 +28,7 @@
       "logo": "https://nexravenjo.com/assets/og/logo-square.png",
       "image": "https://nexravenjo.com/assets/og/og-both.jpg",
       "email": "info@nexravenjo.com",
+      "telephone": "+962796674248",
       "description": "Retail technology company in Amman, Jordan. Builds and supports Mizan: point of sale, inventory, branches, accounting and JoFotara e-invoicing.",
       "address": { "@type": "PostalAddress", "addressLocality": "Amman", "addressCountry": "JO" },
       "areaServed": { "@type": "Country", "name": "Jordan" },
@@ -827,7 +828,7 @@ html.ag-lock body { position: fixed; left: 0; right: 0; width: 100%; }
       <div class="cinfo">
         <div><small data-i="ci_loc"></small><span data-i="ci_loc_v"></span></div>
         <div><small data-i="ci_email"></small><a class="ltr" id="mailLink"></a></div>
-        <div><small data-i="ci_wa"></small><a class="ltr" id="waLink" target="_blank" rel="noopener"></a></div>
+        <div><small data-i="ci_wa"></small><a class="ltr" id="telLink"></a> · <a id="waLink" target="_blank" rel="noopener">WhatsApp</a></div>
         <div><small data-i="ci_hours"></small><span data-i="ci_hours_v"></span></div>
       </div>
     </div>
@@ -891,8 +892,8 @@ html.ag-lock body { position: fixed; left: 0; right: 0; width: 100%; }
 
   /* ---------- config: replace placeholders before going live ---------- */
   var CONTACT_EMAIL = "info@nexravenjo.com";
-  var WA_NUMBER = "962700000000"; // digits only, country code first
-  var WA_DISPLAY = "+962 7X XXX XXXX";
+  var WA_NUMBER = "962796674248"; // digits only, country code first
+  var WA_DISPLAY = "+962 79 667 4248";
 
   /* ---------- icons (stroke, 24px) ---------- */
   var IC = {
@@ -1222,7 +1223,8 @@ html.ag-lock body { position: fixed; left: 0; right: 0; width: 100%; }
     $("copyLine").textContent = d.copyright;
     $("waCta").href = "https://wa.me/" + WA_NUMBER;
     $("mailLink").href = "mailto:" + CONTACT_EMAIL; $("mailLink").textContent = CONTACT_EMAIL;
-    $("waLink").href = "https://wa.me/" + WA_NUMBER; $("waLink").textContent = WA_DISPLAY;
+    $("telLink").href = "tel:+" + WA_NUMBER; $("telLink").textContent = WA_DISPLAY;
+    $("waLink").href = "https://wa.me/" + WA_NUMBER; $("waLink").textContent = isAR() ? "واتساب" : "WhatsApp";
 
     $("mzList").innerHTML = d.mz_list.map(function (m) { return "<li><div><b>" + esc(m[0]) + "</b><span>" + esc(m[1]) + "</span></div></li>"; }).join("");
     $("heroPts").innerHTML = d.hero_pts.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("");

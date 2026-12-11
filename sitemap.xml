@@ -21,4 +21,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nexravenjo.com/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexravenjo.com/"/>
   </url>
+  <url><loc>https://nexravenjo.com/sectors/wholesale.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nexravenjo.com/sectors/supermarket.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nexravenjo.com/sectors/mall.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nexravenjo.com/sectors/pharmacy.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nexravenjo.com/sectors/clinic.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nexravenjo.com/sectors/gym.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nexravenjo.com/sectors/restaurant.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nexravenjo.com/sectors/mobile.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nexravenjo.com/sectors/grocery.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nexravenjo.com/articles/cash-shortage.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://nexravenjo.com/articles/jofotara.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
